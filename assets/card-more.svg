@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" role="img" aria-label="More repositories">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1740"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00f5a0"/><stop offset="1" stop-color="#00d9f5"/></linearGradient>
+    <clipPath id="cp"><rect width="440" height="250" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .path { font: 500 12px 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; fill: #94a3b8; }
+    .title { font: 800 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#acc); }
+    .desc { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; }
+    .cta { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #00f5a0; animation: nudge 2.2s ease-in-out infinite; }
+    .run { stroke-dasharray: 90 1000; animation: run 5s linear infinite; }
+    .cursor { animation: blink 1s steps(2) infinite; }
+    @keyframes run   { to { stroke-dashoffset: -1090; } }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+  </style>
+  <g clip-path="url(#cp)">
+    <rect width="440" height="250" fill="url(#bg)"/>
+    <circle cx="410" cy="30" r="110" fill="#00f5a0" opacity="0.07"/>
+    <rect width="440" height="42" fill="#ffffff" opacity="0.04"/>
+    <circle cx="26" cy="21" r="5" fill="#ff5f57"/><circle cx="44" cy="21" r="5" fill="#febc2e"/><circle cx="62" cy="21" r="5" fill="#28c840"/>
+    <text class="path" x="84" y="25">~/Hritik0052 $ ls repositories<tspan class="cursor"> _</tspan></text>
+    <text class="title" x="28" y="82">More Repositories</text>
+    <rect x="28" y="90" width="48" height="3" rx="1.5" fill="url(#acc)"/>
+    <text class="desc" x="28" y="112">Backend APIs, Django apps, Gen AI</text>
+    <text class="desc" x="28" y="134">experiments and more, always growing.</text>
+    <rect x="28" y="190" width="8" height="20" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="20;7;20" dur="1.40s" repeatCount="indefinite"/><animate attributeName="y" values="190;203;190" dur="1.40s" repeatCount="indefinite"/></rect><rect x="42" y="153" width="8" height="57" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="57;20;57" dur="1.65s" repeatCount="indefinite"/><animate attributeName="y" values="153;190;153" dur="1.65s" repeatCount="indefinite"/></rect><rect x="56" y="171" width="8" height="39" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="39;14;39" dur="1.90s" repeatCount="indefinite"/><animate attributeName="y" values="171;196;171" dur="1.90s" repeatCount="indefinite"/></rect><rect x="70" y="189" width="8" height="21" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="21;7;21" dur="2.15s" repeatCount="indefinite"/><animate attributeName="y" values="189;203;189" dur="2.15s" repeatCount="indefinite"/></rect><rect x="84" y="152" width="8" height="58" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="58;20;58" dur="2.40s" repeatCount="indefinite"/><animate attributeName="y" values="152;190;152" dur="2.40s" repeatCount="indefinite"/></rect><rect x="98" y="170" width="8" height="40" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="40;14;40" dur="1.40s" repeatCount="indefinite"/><animate attributeName="y" values="170;196;170" dur="1.40s" repeatCount="indefinite"/></rect><rect x="112" y="188" width="8" height="22" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="22;8;22" dur="1.65s" repeatCount="indefinite"/><animate attributeName="y" values="188;202;188" dur="1.65s" repeatCount="indefinite"/></rect><rect x="126" y="151" width="8" height="59" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="59;21;59" dur="1.90s" repeatCount="indefinite"/><animate attributeName="y" values="151;189;151" dur="1.90s" repeatCount="indefinite"/></rect><rect x="140" y="169" width="8" height="41" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="41;14;41" dur="2.15s" repeatCount="indefinite"/><animate attributeName="y" values="169;196;169" dur="2.15s" repeatCount="indefinite"/></rect><rect x="154" y="187" width="8" height="23" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="23;8;23" dur="2.40s" repeatCount="indefinite"/><animate attributeName="y" values="187;202;187" dur="2.40s" repeatCount="indefinite"/></rect><rect x="168" y="150" width="8" height="60" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="60;21;60" dur="1.40s" repeatCount="indefinite"/><animate attributeName="y" values="150;189;150" dur="1.40s" repeatCount="indefinite"/></rect><rect x="182" y="168" width="8" height="42" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="42;15;42" dur="1.65s" repeatCount="indefinite"/><animate attributeName="y" values="168;195;168" dur="1.65s" repeatCount="indefinite"/></rect><rect x="196" y="186" width="8" height="24" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="24;8;24" dur="1.90s" repeatCount="indefinite"/><animate attributeName="y" values="186;202;186" dur="1.90s" repeatCount="indefinite"/></rect><rect x="210" y="149" width="8" height="61" rx="4" fill="url(#acc)" opacity="0.85"><animate attributeName="height" values="61;21;61" dur="2.15s" repeatCount="indefinite"/><animate attributeName="y" values="149;189;149" dur="2.15s" repeatCount="indefinite"/></rect>
+    <text class="cta" x="236" y="238">Explore all repositories  →</text>
+  </g>
+  <rect x="1.5" y="1.5" width="437" height="247" rx="21" fill="none" stroke="#00f5a0" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect class="run" x="1.5" y="1.5" width="437" height="247" rx="21" fill="none" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" pathLength="1000"/>
+</svg>

@@ -43,27 +43,42 @@ Building scalable backends and applying Generative AI — with hands-on focus on
 
 ## 📂 Projects
 
+<div align="center">
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>🧠 SentiTrackAI</h3>
-      <p>AI-driven sentiment tracking and analysis.</p>
-      <a href="https://github.com/Hritik0052/SentiTrackAI"><img src="https://img.shields.io/badge/View_Repo-412991?style=for-the-badge&logo=github" alt="View SentiTrackAI" /></a>
+    <td align="center" width="50%">
+      <a href="https://github.com/Hritik0052/SentiTrackAI"><img src="assets/card-sentitrackai.svg" alt="SentiTrackAI" width="100%" /></a><br/>
+      <img src="https://img.shields.io/github/stars/Hritik0052/SentiTrackAI?style=flat-square&labelColor=0f172a&color=fbbf24&logo=github" alt="stars" />
+      <img src="https://img.shields.io/github/forks/Hritik0052/SentiTrackAI?style=flat-square&labelColor=0f172a&color=00d9f5&logo=git&logoColor=white" alt="forks" />
+      <img src="https://img.shields.io/github/last-commit/Hritik0052/SentiTrackAI?style=flat-square&labelColor=0f172a&color=34d399" alt="last commit" />
+      <img src="https://img.shields.io/github/languages/top/Hritik0052/SentiTrackAI?style=flat-square&labelColor=0f172a&color=a78bfa" alt="top language" />
     </td>
-    <td width="33%" valign="top">
-      <h3>🧾 Billing Management System</h3>
-      <p>Django system for managing bills, items and employees. PDF reports, admin &amp; employee dashboards.</p>
-      <a href="https://github.com/Hritik0052/BP"><img src="https://img.shields.io/badge/View_Repo-092E20?style=for-the-badge&logo=github" alt="View Billing System" /></a>
+    <td align="center" width="50%">
+      <a href="https://github.com/Hritik0052/BP"><img src="assets/card-billing.svg" alt="Billing Management System" width="100%" /></a><br/>
+      <img src="https://img.shields.io/github/stars/Hritik0052/BP?style=flat-square&labelColor=0f172a&color=fbbf24&logo=github" alt="stars" />
+      <img src="https://img.shields.io/github/forks/Hritik0052/BP?style=flat-square&labelColor=0f172a&color=00d9f5&logo=git&logoColor=white" alt="forks" />
+      <img src="https://img.shields.io/github/last-commit/Hritik0052/BP?style=flat-square&labelColor=0f172a&color=34d399" alt="last commit" />
+      <img src="https://img.shields.io/github/languages/top/Hritik0052/BP?style=flat-square&labelColor=0f172a&color=a78bfa" alt="top language" />
     </td>
-    <td width="33%" valign="top">
-      <h3>🎫 Ticket Raising System</h3>
-      <p>Django app for raising and tracking tickets, with auto-escalation of unresolved ones.</p>
-      <a href="https://github.com/Hritik0052/Ticket-Raising-System"><img src="https://img.shields.io/badge/View_Repo-A30000?style=for-the-badge&logo=github" alt="View Ticket System" /></a>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Hritik0052/Ticket-Raising-System"><img src="assets/card-ticket.svg" alt="Ticket Raising System" width="100%" /></a><br/>
+      <img src="https://img.shields.io/github/stars/Hritik0052/Ticket-Raising-System?style=flat-square&labelColor=0f172a&color=fbbf24&logo=github" alt="stars" />
+      <img src="https://img.shields.io/github/forks/Hritik0052/Ticket-Raising-System?style=flat-square&labelColor=0f172a&color=00d9f5&logo=git&logoColor=white" alt="forks" />
+      <img src="https://img.shields.io/github/last-commit/Hritik0052/Ticket-Raising-System?style=flat-square&labelColor=0f172a&color=34d399" alt="last commit" />
+      <img src="https://img.shields.io/github/languages/top/Hritik0052/Ticket-Raising-System?style=flat-square&labelColor=0f172a&color=a78bfa" alt="top language" />
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Hritik0052?tab=repositories"><img src="assets/card-more.svg" alt="More repositories" width="100%" /></a><br/>
+      <img src="https://img.shields.io/github/followers/Hritik0052?style=flat-square&labelColor=0f172a&color=00f5a0&logo=github" alt="followers" />
+      <img src="https://img.shields.io/github/stars/Hritik0052?style=flat-square&labelColor=0f172a&color=fbbf24&logo=github" alt="stars" />
     </td>
   </tr>
 </table>
+</div>
 
-Explore more in my [repositories](https://github.com/Hritik0052?tab=repositories).
+<sub>Live stars, forks, last-commit and top-language badges update automatically from GitHub.</sub>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 

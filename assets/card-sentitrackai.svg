@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" role="img" aria-label="SentiTrackAI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1740"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#00d9f5"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cp"><rect width="440" height="250" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .path { font: 500 12px 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; fill: #94a3b8; }
+    .title { font: 800 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#acc); opacity: 0; animation: rise .7s .3s ease-out forwards; }
+    .desc { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; opacity: 0; animation: rise .7s ease-out forwards; }
+    .chip { opacity: 0; animation: pop .6s cubic-bezier(.2,.9,.3,1.3) forwards; }
+    .chiptxt { font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #f1f5f9; }
+    .cta { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #a78bfa; animation: nudge 2.2s ease-in-out infinite; }
+    .badge { font: 700 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1px; fill: #a78bfa; }
+    .run { stroke-dasharray: 90 1000; animation: run 5s linear infinite; }
+    .sheen { animation: sweep 6s ease-in-out infinite; }
+    .dot { animation: blink 1.6s ease-in-out infinite; }
+    .cursor { animation: blink 1s steps(2) infinite; }
+    @keyframes rise  { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pop   { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: scale(1); } }
+    @keyframes run   { to { stroke-dashoffset: -1090; } }
+    @keyframes sweep { 0% { transform: translateX(-260px); } 55%,100% { transform: translateX(520px); } }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+  </style>
+  <g clip-path="url(#cp)">
+    <rect width="440" height="250" fill="url(#bg)"/>
+    <circle cx="410" cy="30" r="110" fill="#a78bfa" opacity="0.07"/>
+    <rect width="440" height="42" fill="#ffffff" opacity="0.04"/>
+    <circle cx="26" cy="21" r="5" fill="#ff5f57"/><circle cx="44" cy="21" r="5" fill="#febc2e"/><circle cx="62" cy="21" r="5" fill="#28c840"/>
+    <text class="path" x="84" y="25">~/Hritik0052/SentiTrackAI<tspan class="cursor"> _</tspan></text>
+    <circle class="dot" cx="344" cy="21" r="4" fill="#a78bfa"/>
+    <text class="badge" x="354" y="25">AI / NLP</text>
+    <text class="title" x="28" y="82">SentiTrackAI</text>
+    <rect x="28" y="90" width="48" height="3" rx="1.5" fill="url(#acc)"/>
+    <text x="28" y="112" class="desc" style="animation-delay:0.7s">AI-driven sentiment tracking and</text><text x="28" y="134" class="desc" style="animation-delay:0.85s">analysis of text and opinions.</text>
+    <g transform="translate(28,176)"><g class="chip" style="animation-delay:1.0s"><rect width="78" height="30" rx="15" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-width="1.3"/><text x="39.0" y="20" text-anchor="middle" class="chiptxt">Python</text></g></g><g transform="translate(116,176)"><g class="chip" style="animation-delay:1.15s"><rect width="54" height="30" rx="15" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-width="1.3"/><text x="27.0" y="20" text-anchor="middle" class="chiptxt">NLP</text></g></g><g transform="translate(180,176)"><g class="chip" style="animation-delay:1.3s"><rect width="134" height="30" rx="15" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-width="1.3"/><text x="67.0" y="20" text-anchor="middle" class="chiptxt">Generative AI</text></g></g>
+    <text class="cta" x="28" y="238">View repository  →</text>
+    <rect class="sheen" x="0" y="0" width="140" height="250" fill="url(#sheen)" transform="skewX(-20)"/>
+  </g>
+  <rect x="1.5" y="1.5" width="437" height="247" rx="21" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect class="run" x="1.5" y="1.5" width="437" height="247" rx="21" fill="none" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" pathLength="1000"/>
+</svg>
