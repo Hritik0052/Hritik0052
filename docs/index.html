@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hritik · Your Friendly Neighbourhood Backend Developer</title>
+<meta name="description" content="Hritik's interactive profile: drag the spider, click to shoot a web.">
+<style>
+  :root { --red:#e23636; --blue:#2f6bff; --navy:#070b1a; --web:#dbe7ff; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; background: var(--navy); color: #f1f5f9;
+    font: 16px/1.5 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  body { background:
+      radial-gradient(1200px 700px at 85% -10%, rgba(226,54,54,.28), transparent 60%),
+      radial-gradient(1000px 700px at -10% 110%, rgba(47,107,255,.30), transparent 60%),
+      linear-gradient(160deg, #070b1a, #0d1640 60%, #14081a); background-attachment: fixed; }
+  canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; touch-action: none; cursor: crosshair; }
+  main { position: relative; z-index: 1; max-width: 980px; margin: 0 auto; padding: 56px 24px 120px; pointer-events: none; }
+  main a, main .pill, main .card, main button { pointer-events: auto; }
+  .impact { font-family: Impact, 'Arial Black', 'Haettenschweiler', sans-serif; text-transform: uppercase; }
+  .tag { display: inline-block; background: #fff; color: var(--red); padding: 4px 14px; border: 2px solid var(--navy);
+    border-radius: 4px; letter-spacing: 2px; font-size: 14px; }
+  h1 { font-size: clamp(64px, 14vw, 150px); line-height: .95; margin: 14px 0 6px; color: #fff; letter-spacing: 3px;
+    text-shadow: 6px 6px 0 var(--red), 12px 12px 0 rgba(47,107,255,.55); transform: skewX(-8deg); }
+  .sub { font-weight: 800; font-style: italic; font-size: clamp(18px, 3vw, 26px); letter-spacing: 3px; }
+  .sub span { color: #9db8ff; }
+  h2 { font-size: 22px; letter-spacing: 3px; margin: 56px 0 18px; color: #fff; }
+  h2::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 6px; background: linear-gradient(90deg, var(--red), var(--blue)); }
+  .cat { margin: 22px 0 8px; font-size: 14px; letter-spacing: 2.5px; }
+  .cat small { font: 600 11px 'Cascadia Code', Consolas, monospace; letter-spacing: 1.5px; color: #8fa3c8; margin-left: 8px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 12px; }
+  .pill { --c: #fff; padding: 8px 18px 8px 14px; border-radius: 999px; border: 2px solid var(--c); background: rgba(7,11,26,.85);
+    box-shadow: 3px 3px 0 color-mix(in srgb, var(--c) 35%, transparent); font-weight: 700; font-size: 14px;
+    transition: transform .18s, box-shadow .18s, background .18s; cursor: default; }
+  .pill::before { content: "✳"; color: var(--c); margin-right: 8px; }
+  .pill:hover { transform: translateY(-4px) rotate(-1.5deg); background: color-mix(in srgb, var(--c) 22%, #070b1a);
+    box-shadow: 5px 7px 0 color-mix(in srgb, var(--c) 45%, transparent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .card { --c: var(--red); display: block; color: inherit; text-decoration: none; padding: 20px 22px 18px; border-radius: 20px;
+    background: linear-gradient(135deg, rgba(7,11,26,.92), rgba(16,26,69,.92)); border: 2px solid color-mix(in srgb, var(--c) 55%, transparent);
+    transition: transform .2s, box-shadow .2s, border-color .2s; position: relative; overflow: hidden; }
+  .card:hover { transform: translateY(-6px) rotate(-.6deg); border-color: var(--c); box-shadow: 0 14px 40px color-mix(in srgb, var(--c) 35%, transparent); }
+  .card .n { display: inline-block; background: var(--c); color: var(--navy); padding: 2px 10px; border-radius: 3px; font-size: 13px; letter-spacing: 1px; }
+  .card h3 { font-size: 24px; margin: 10px 0 4px; letter-spacing: 1px; color: var(--c); }
+  .card p { margin: 0 0 12px; color: #cbd5e1; font-size: 14px; }
+  .card .go { font-size: 14px; letter-spacing: 2px; color: var(--c); }
+  .card .go::after { content: " ▸"; display: inline-block; transition: transform .2s; }
+  .card:hover .go::after { transform: translateX(6px); }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { padding: 10px 22px; border-radius: 999px; background: var(--red); color: #fff; text-decoration: none; font-weight: 800;
+    letter-spacing: 1px; border: 2px solid #fff; transition: transform .18s, background .18s; }
+  .btn.alt { background: var(--blue); }
+  .btn:hover { transform: translateY(-3px) scale(1.04); }
+  #hud { position: fixed; z-index: 2; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; gap: 10px; align-items: center;
+    flex-wrap: wrap; justify-content: center; padding: 8px 14px; border-radius: 999px; background: rgba(7,11,26,.85);
+    border: 1px solid rgba(219,231,255,.35); font-size: 13px; backdrop-filter: blur(6px); max-width: calc(100% - 24px); }
+  #hud button { font: inherit; font-weight: 700; color: #fff; background: rgba(47,107,255,.35); border: 1px solid var(--blue);
+    border-radius: 999px; padding: 3px 12px; cursor: pointer; }
+  #hud button:hover { background: var(--blue); }
+  #hud b { color: #ff7a7a; }
+  footer { margin-top: 70px; text-align: center; color: #9db8ff; letter-spacing: 2px; font-size: 13px; }
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+
+<main>
+  <span class="tag impact">Your friendly neighbourhood</span>
+  <h1 class="impact">Hritik</h1>
+  <div class="sub impact">Backend Developer <span>· Python · Node.js · Gen AI</span></div>
+
+  <h2 class="impact">Powers &amp; Abilities</h2>
+  <div id="skills"></div>
+
+  <h2 class="impact">Web-Files · Projects</h2>
+  <div class="grid">
+    <a class="card" style="--c:#ff4a4a" href="https://github.com/Hritik0052/SentiTrackAI" target="_blank" rel="noopener">
+      <span class="n impact">Web-File 01</span><h3 class="impact">SentiTrackAI</h3>
+      <p>AI-driven sentiment tracking and analysis.</p><span class="go impact">Swing to the repo</span></a>
+    <a class="card" style="--c:#5b8cff" href="https://github.com/Hritik0052/BP" target="_blank" rel="noopener">
+      <span class="n impact">Web-File 02</span><h3 class="impact">Billing Management System</h3>
+      <p>Bills, items and employees, with PDF reports and role-based dashboards.</p><span class="go impact">Swing to the repo</span></a>
+    <a class="card" style="--c:#f472b6" href="https://github.com/Hritik0052/Ticket-Raising-System" target="_blank" rel="noopener">
+      <span class="n impact">Web-File 03</span><h3 class="impact">Ticket Raising System</h3>
+      <p>Raise and track tickets, with automatic escalation of unresolved ones.</p><span class="go impact">Swing to the repo</span></a>
+    <a class="card" style="--c:#fbbf24" href="https://github.com/Hritik0052?tab=repositories" target="_blank" rel="noopener">
+      <span class="n impact">Next adventure</span><h3 class="impact">More Repositories</h3>
+      <p>Backend APIs, Django apps and Gen AI experiments.</p><span class="go impact">Explore the multiverse</span></a>
+  </div>
+
+  <h2 class="impact">Call for Backup</h2>
+  <div class="links">
+    <a class="btn" href="https://github.com/Hritik0052" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/hritik-sharma-0a629525a/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://leetcode.com/u/6g1hDmkoCk/" target="_blank" rel="noopener">LeetCode</a>
+  </div>
+
+  <footer class="impact">Thanks for swinging by · Hritik will return in: your next pull request</footer>
+</main>
+
+<div id="hud">
+  <span><b>Drag</b> the spider</span><span>·</span>
+  <span><b>Click</b> anywhere to shoot a web</span><span>·</span>
+  <button id="down" type="button">Reel out ▼</button>
+  <button id="up" type="button">Reel in ▲</button>
+  <button id="reset" type="button">Reset</button>
+</div>
+
+<script>
+(function () {
+  // ---------- page content ----------
+  var CATS = [
+    ["Languages", "Peter Parker", "#ff5a5a", ["Python", "JavaScript", "HTML", "CSS"]],
+    ["Backend & Frameworks", "Miles Morales", "#ff7a59", ["Node.js", "Express", "Django", "Django REST Framework", "FastAPI"]],
+    ["Frontend", "Spider-Gwen", "#f472b6", ["Bootstrap", "Tailwind CSS", "JavaScript"]],
+    ["Databases", "Spider-Man 2099", "#5b8cff", ["SQL", "PostgreSQL", "SQLite"]],
+    ["Generative AI", "Peni Parker", "#22d3ee", ["LLM Fundamentals", "Token Flows", "Context Management", "Prompt Optimization", "Cost & Latency Tuning", "API Integration"]],
+    ["Tools & Version Control", "Spider-Punk", "#c4b5fd", ["Git", "GitHub", "VS Code"]],
+    ["Other", "Spider-Ham", "#fbbf24", ["REST API Design", "Authentication", "Role-Based Access", "PDF Generation"]]
+  ];
+  var sk = document.getElementById("skills");
+  CATS.forEach(function (c) {
+    var h = document.createElement("div");
+    h.className = "cat impact"; h.style.color = c[2];
+    h.textContent = c[0]; var s = document.createElement("small"); s.textContent = "// " + c[1].toUpperCase(); h.appendChild(s);
+    var w = document.createElement("div"); w.className = "pills";
+    c[3].forEach(function (t) { var p = document.createElement("span"); p.className = "pill"; p.style.setProperty("--c", c[2]); p.textContent = t; w.appendChild(p); });
+    sk.appendChild(h); sk.appendChild(w);
+  });
+
+  // ---------- canvas ----------
+  var cv = document.getElementById("c"), ctx = cv.getContext("2d");
+  var W = 0, H = 0, DPR = 1;
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  window.addEventListener("resize", resize); resize();
+
+  // ---------- spider state (verlet rope pendulum) ----------
+  var G = 1900, DAMP = 0.9935;
+  var anchor, p, pp, L, dragging = false, shot = null, last = null, lastPt = null, t0 = performance.now();
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function reset() {
+    anchor = { x: W * 0.78, y: -4 };
+    L = Math.min(260, H * 0.4);
+    p = { x: anchor.x + 90, y: anchor.y + L * 0.95 };
+    pp = { x: p.x, y: p.y }; shot = null; dragging = false;
+  }
+  reset();
+
+  function onSpider(x, y) { var dx = x - p.x, dy = y - p.y; return dx * dx + dy * dy < 46 * 46; }
+  function isUi(el) { return el.closest && el.closest("a, button, .pill, #hud"); }
+
+  window.addEventListener("pointerdown", function (e) {
+    if (isUi(e.target)) return;
+    if (onSpider(e.clientX, e.clientY)) { dragging = true; lastPt = { x: e.clientX, y: e.clientY, t: performance.now() }; e.preventDefault(); return; }
+    shot = { tx: e.clientX, ty: e.clientY, start: performance.now() };   // shoot a web
+  });
+  window.addEventListener("pointermove", function (e) {
+    if (!dragging) return;
+    var dx = e.clientX - anchor.x, dy = e.clientY - anchor.y, d = Math.hypot(dx, dy) || 1;
+    var k = d > L ? L / d : 1;
+    var nx = anchor.x + dx * k, ny = anchor.y + dy * k;
+    var now = performance.now(), dt = Math.max((now - lastPt.t) / 1000, 0.001);
+    last = { vx: (nx - p.x) / dt, vy: (ny - p.y) / dt };
+    p.x = nx; p.y = ny; lastPt = { x: e.clientX, y: e.clientY, t: now };
+  });
+  function release() {
+    if (!dragging) return; dragging = false;
+    var v = last || { vx: 0, vy: 0 }, dt = 1 / 60;
+    pp.x = p.x - Math.max(-2400, Math.min(2400, v.vx)) * dt;
+    pp.y = p.y - Math.max(-2400, Math.min(2400, v.vy)) * dt;
+  }
+  window.addEventListener("pointerup", release); window.addEventListener("pointercancel", release);
+
+  function reel(d) { L = Math.max(60, Math.min(Math.max(H - 60, 200), L + d)); }
+  document.getElementById("up").onclick = function () { reel(-60); };
+  document.getElementById("down").onclick = function () { reel(60); };
+  document.getElementById("reset").onclick = reset;
+  window.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowUp") { reel(-30); e.preventDefault(); }
+    else if (e.key === "ArrowDown") { reel(30); e.preventDefault(); }
+    else if (e.key === "r" || e.key === "R") reset();
+  });
+
+  // ---------- physics ----------
+  function step(dt) {
+    if (dragging) return;
+    var vx = (p.x - pp.x) * DAMP, vy = (p.y - pp.y) * DAMP;
+    pp.x = p.x; pp.y = p.y;
+    p.x += vx; p.y += vy + G * dt * dt;
+    var dx = p.x - anchor.x, dy = p.y - anchor.y, d = Math.hypot(dx, dy) || 1;
+    if (d > L) { p.x = anchor.x + dx * L / d; p.y = anchor.y + dy * L / d; }
+    if (p.y > H - 24) { p.y = H - 24; pp.y = p.y; }
+    if (p.x < 24) { p.x = 24; pp.x = p.x; } else if (p.x > W - 24) { p.x = W - 24; pp.x = p.x; }
+  }
+
+  // ---------- drawing ----------
+  function web(cx, cy, R, a0, a1, rays, rings, alpha) {
+    ctx.strokeStyle = "rgba(219,231,255," + alpha + ")"; ctx.lineWidth = 1.2; ctx.beginPath();
+    var angs = [], i, k;
+    for (i = 0; i < rays; i++) angs.push(a0 + (a1 - a0) * i / (rays - 1));
+    angs.forEach(function (a) { ctx.moveTo(cx, cy); ctx.lineTo(cx + R * Math.cos(a), cy + R * Math.sin(a)); });
+    for (k = 1; k <= rings; k++) {
+      var r = R * Math.pow(k / rings, 1.15);
+      for (i = 0; i < rays - 1; i++) {
+        var m = (angs[i] + angs[i + 1]) / 2;
+        ctx.moveTo(cx + r * Math.cos(angs[i]), cy + r * Math.sin(angs[i]));
+        ctx.quadraticCurveTo(cx + r * 0.86 * Math.cos(m), cy + r * 0.86 * Math.sin(m), cx + r * Math.cos(angs[i + 1]), cy + r * Math.sin(angs[i + 1]));
+      }
+    }
+    ctx.stroke();
+  }
+  function bgWebs() {
+    var s = Math.min(W, H) * 0.7, PI = Math.PI;
+    web(W, 0, s, PI / 2, PI, 8, 8, 0.2);
+    web(0, H, s * 0.85, -PI / 2, 0, 8, 7, 0.17);
+    web(0, 0, s * 0.55, 0, PI / 2, 6, 5, 0.12);
+    web(W, H, s * 0.55, PI, PI * 1.5, 6, 5, 0.12);
+  }
+  function thread(x1, y1, x2, y2, sag) {
+    ctx.strokeStyle = "rgba(219,231,255,.95)"; ctx.lineWidth = 1.8; ctx.beginPath();
+    ctx.moveTo(x1, y1); ctx.quadraticCurveTo((x1 + x2) / 2, (y1 + y2) / 2 + sag, x2, y2); ctx.stroke();
+  }
+  function spider(x, y, ang, tm) {
+    ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.scale(1.45, 1.45);
+    ctx.strokeStyle = "#dbe7ff"; ctx.lineWidth = 2.4; ctx.lineCap = "round";
+    var legs = [[-6, 20, -18, 30, -6], [-2, 24, -6, 34, 6], [2, 24, 6, 32, 18], [6, 18, 14, 24, 28]];
+    [-1, 1].forEach(function (sx) {
+      legs.forEach(function (l, i) {
+        var w = Math.sin(tm * 6 + i * 1.3 + (sx > 0 ? 1.6 : 0)) * 2.2;
+        ctx.beginPath(); ctx.moveTo(0, l[0]); ctx.quadraticCurveTo(sx * l[1], l[2] + w, sx * l[3], l[4] + w); ctx.stroke();
+      });
+    });
+    ctx.fillStyle = "#e23636"; ctx.beginPath(); ctx.ellipse(0, -8, 11, 14, 0, 0, 7); ctx.fill();
+    ctx.fillStyle = "rgba(7,11,26,.85)"; ctx.beginPath();
+    ctx.moveTo(-4, -16); ctx.lineTo(4, -16); ctx.lineTo(0, -8); ctx.lineTo(4, 0); ctx.lineTo(-4, 0); ctx.lineTo(0, -8); ctx.fill();
+    ctx.fillStyle = "#2f6bff"; ctx.beginPath(); ctx.ellipse(0, 10, 8.5, 8, 0, 0, 7); ctx.fill();
+    ctx.fillStyle = "#fff";
+    ctx.beginPath(); ctx.ellipse(-3.4, 12, 2.8, 3.6, -0.2, 0, 7); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(3.4, 12, 2.8, 3.6, 0.2, 0, 7); ctx.fill();
+    ctx.restore();
+  }
+
+  var prev = performance.now(), acc = 0;
+  function frame(now) {
+    var tm = (now - t0) / 1000, dt = Math.min((now - prev) / 1000, 0.05); prev = now;
+    if (!reduce) { acc += dt; while (acc >= 1 / 120) { step(1 / 120); acc -= 1 / 120; } }
+    else { p.x = anchor.x; p.y = anchor.y + L; pp.x = p.x; pp.y = p.y; }
+
+    // web-shot animation: line flies out, then becomes the new anchor
+    if (shot) {
+      var k = Math.min((now - shot.start) / 140, 1);
+      if (k >= 1) { anchor = { x: shot.tx, y: shot.ty }; L = Math.max(60, Math.hypot(p.x - anchor.x, p.y - anchor.y) * 0.985); shot.done = true; }
+    }
+
+    ctx.clearRect(0, 0, W, H); bgWebs();
+
+    var d = Math.hypot(p.x - anchor.x, p.y - anchor.y);
+    var sag = Math.max(0, (L - d)) * 0.6;
+    var ux = (p.x - anchor.x) / (d || 1), uy = (p.y - anchor.y) / (d || 1);
+    var ang = Math.atan2(-ux, uy);
+    var ax = p.x - ux * 30 * 1.45 * 0.7, ay = p.y - uy * 30 * 1.45 * 0.7;   // thread meets the abdomen
+    thread(anchor.x, anchor.y, ax, ay, sag);
+    ctx.fillStyle = "#dbe7ff"; ctx.beginPath(); ctx.arc(anchor.x, anchor.y, 3, 0, 7); ctx.fill();
+
+    if (shot && !shot.done) {
+      var kk = Math.min((now - shot.start) / 140, 1);
+      ctx.strokeStyle = "rgba(255,255,255,.9)"; ctx.lineWidth = 2.2; ctx.beginPath();
+      ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + (shot.tx - p.x) * kk, p.y + (shot.ty - p.y) * kk); ctx.stroke();
+    }
+    if (shot && shot.done) shot = null;
+
+    spider(p.x, p.y, ang, tm);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

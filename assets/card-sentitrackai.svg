@@ -1,46 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" role="img" aria-label="SentiTrackAI">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="260" viewBox="0 0 440 260" role="img" aria-label="SentiTrackAI">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1740"/></linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#00d9f5"/></linearGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="cp"><rect width="440" height="250" rx="22"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#101a45"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4a4a"/><stop offset="1" stop-color="#ff9a5a"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="cp"><rect width="440" height="260" rx="22"/></clipPath>
   </defs>
   <style>
-    .path { font: 500 12px 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; fill: #94a3b8; }
-    .title { font: 800 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#acc); opacity: 0; animation: rise .7s .3s ease-out forwards; }
+    .tiny { font: 600 11px 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; fill: #8fa3c8; letter-spacing: 1px; }
+    .num { font: 15px Impact, 'Arial Black', 'Haettenschweiler', 'Segoe UI', sans-serif; fill: #070b1a; letter-spacing: 1px; }
+    .title { font: 26px Impact, 'Arial Black', 'Haettenschweiler', 'Segoe UI', sans-serif; letter-spacing: 1px; fill: url(#acc); opacity: 0; animation: rise .7s .3s ease-out forwards; }
     .desc { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; opacity: 0; animation: rise .7s ease-out forwards; }
     .chip { opacity: 0; animation: pop .6s cubic-bezier(.2,.9,.3,1.3) forwards; }
-    .chiptxt { font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #f1f5f9; }
-    .cta { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #a78bfa; animation: nudge 2.2s ease-in-out infinite; }
-    .badge { font: 700 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1px; fill: #a78bfa; }
-    .run { stroke-dasharray: 90 1000; animation: run 5s linear infinite; }
+    .chiptxt { font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #f8fafc; }
+    .cta { font: 15px Impact, 'Arial Black', 'Haettenschweiler', 'Segoe UI', sans-serif; letter-spacing: 2px; fill: #ff4a4a; animation: nudge 2.2s ease-in-out infinite; }
+    .st { font: 800 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.5px; fill: #ff4a4a; }
+    .run { stroke-dasharray: 110 1000; animation: run 5s linear infinite; }
     .sheen { animation: sweep 6s ease-in-out infinite; }
-    .dot { animation: blink 1.6s ease-in-out infinite; }
-    .cursor { animation: blink 1s steps(2) infinite; }
+    .dot { animation: blink 1.4s ease-in-out infinite; }
+    .web { animation: breathe 5s ease-in-out infinite; }
     @keyframes rise  { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes pop   { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: scale(1); } }
-    @keyframes run   { to { stroke-dashoffset: -1090; } }
-    @keyframes sweep { 0% { transform: translateX(-260px); } 55%,100% { transform: translateX(520px); } }
-    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
-    @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
-  </style>
+    @keyframes run   { to { stroke-dashoffset: -1110; } }
+    @keyframes sweep { 0% { transform: translateX(-260px) skewX(-20deg); } 55%,100% { transform: translateX(560px) skewX(-20deg); } }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .2; } }
+    @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+    @keyframes breathe { 0%,100% { opacity: .22; } 50% { opacity: .42; } }
+</style>
   <g clip-path="url(#cp)">
-    <rect width="440" height="250" fill="url(#bg)"/>
-    <circle cx="410" cy="30" r="110" fill="#a78bfa" opacity="0.07"/>
-    <rect width="440" height="42" fill="#ffffff" opacity="0.04"/>
-    <circle cx="26" cy="21" r="5" fill="#ff5f57"/><circle cx="44" cy="21" r="5" fill="#febc2e"/><circle cx="62" cy="21" r="5" fill="#28c840"/>
-    <text class="path" x="84" y="25">~/Hritik0052/SentiTrackAI<tspan class="cursor"> _</tspan></text>
-    <circle class="dot" cx="344" cy="21" r="4" fill="#a78bfa"/>
-    <text class="badge" x="354" y="25">AI / NLP</text>
-    <text class="title" x="28" y="82">SentiTrackAI</text>
-    <rect x="28" y="90" width="48" height="3" rx="1.5" fill="url(#acc)"/>
-    <text x="28" y="112" class="desc" style="animation-delay:0.7s">AI-driven sentiment tracking and</text><text x="28" y="134" class="desc" style="animation-delay:0.85s">analysis of text and opinions.</text>
-    <g transform="translate(28,176)"><g class="chip" style="animation-delay:1.0s"><rect width="78" height="30" rx="15" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-width="1.3"/><text x="39.0" y="20" text-anchor="middle" class="chiptxt">Python</text></g></g><g transform="translate(116,176)"><g class="chip" style="animation-delay:1.15s"><rect width="54" height="30" rx="15" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-width="1.3"/><text x="27.0" y="20" text-anchor="middle" class="chiptxt">NLP</text></g></g><g transform="translate(180,176)"><g class="chip" style="animation-delay:1.3s"><rect width="134" height="30" rx="15" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-width="1.3"/><text x="67.0" y="20" text-anchor="middle" class="chiptxt">Generative AI</text></g></g>
-    <text class="cta" x="28" y="238">View repository  →</text>
-    <rect class="sheen" x="0" y="0" width="140" height="250" fill="url(#sheen)" transform="skewX(-20)"/>
+    <rect width="440" height="260" fill="url(#bg)"/>
+    <path class="web" d="M440.0 0.0L440.0 190.0M440.0 0.0L381.3 180.7M440.0 0.0L328.3 153.7M440.0 0.0L286.3 111.7M440.0 0.0L259.3 58.7M440.0 0.0L250.0 0.0M440.0 29.8Q436.0 25.4 430.8 28.4M430.8 28.4Q428.3 22.9 422.5 24.1M422.5 24.1Q421.8 18.2 415.9 17.5M415.9 17.5Q417.1 11.7 411.6 9.2M411.6 9.2Q414.6 4.0 410.2 0.0M440.0 66.2Q431.1 56.3 419.5 63.0M419.5 63.0Q414.1 50.8 401.1 53.6M401.1 53.6Q399.7 40.3 386.4 38.9M386.4 38.9Q389.2 25.9 377.0 20.5M377.0 20.5Q383.7 8.9 373.8 0.0M440.0 105.6Q425.8 89.7 407.4 100.4M407.4 100.4Q398.8 80.9 377.9 85.4M377.9 85.4Q375.8 64.2 354.6 62.1M354.6 62.1Q359.1 41.2 339.6 32.6M339.6 32.6Q350.3 14.2 334.4 0.0M440.0 147.0Q420.2 124.9 394.6 139.8M394.6 139.8Q382.6 112.6 353.6 118.9M353.6 118.9Q350.6 89.4 321.1 86.4M321.1 86.4Q327.4 57.4 300.2 45.4M300.2 45.4Q315.1 19.8 293.0 0.0M440.0 190.0Q414.4 161.4 381.3 180.7M381.3 180.7Q365.8 145.6 328.3 153.7M328.3 153.7Q324.5 115.5 286.3 111.7M286.3 111.7Q294.4 74.2 259.3 58.7M259.3 58.7Q278.6 25.6 250.0 0.0" fill="none" stroke="#ff4a4a" stroke-width="1.3"/>
+    <path class="web" d="M0.0 260.0L-0.0 140.0M0.0 260.0L45.9 149.1M0.0 260.0L84.9 175.1M0.0 260.0L110.9 214.1M0.0 260.0L120.0 260.0M-0.0 226.1Q5.7 231.4 13.0 228.7M13.0 228.7Q16.2 235.7 24.0 236.0M24.0 236.0Q24.3 243.8 31.3 247.0M31.3 247.0Q28.6 254.3 33.9 260.0M-0.0 184.7Q12.6 196.5 28.8 190.5M28.8 190.5Q36.0 206.2 53.2 206.8M53.2 206.8Q53.8 224.0 69.5 231.2M69.5 231.2Q63.5 247.4 75.3 260.0M-0.0 140.0Q20.1 158.8 45.9 149.1M45.9 149.1Q57.3 174.2 84.9 175.1M84.9 175.1Q85.8 202.7 110.9 214.1M110.9 214.1Q101.2 239.9 120.0 260.0" fill="none" stroke="#dbe7ff" stroke-width="1.1" opacity=".4"/>
+    <rect width="440" height="40" fill="#fff" opacity=".04"/>
+    <g transform="translate(406,0)"><g><animateTransform attributeName="transform" type="rotate" values="-12;12;-12" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.6s" begin="-0.4s" repeatCount="indefinite"/><line x1="0" y1="0" x2="0" y2="24.0" stroke="#dbe7ff" stroke-width="1.6" opacity=".9"/><g transform="translate(0,36.1)"><g transform="scale(0.55)"><path d="M0 -6 Q-20 -18 -30 -6" fill="none" stroke="#dbe7ff" stroke-width="2.4" stroke-linecap="round"/><path d="M0 -2 Q-24 -6 -34 6" fill="none" stroke="#dbe7ff" stroke-width="2.4" stroke-linecap="round"/><path d="M0 2 Q-24 6 -32 18" fill="none" stroke="#dbe7ff" stroke-width="2.4" stroke-linecap="round"/><path d="M0 6 Q-18 14 -24 28" fill="none" stroke="#dbe7ff" stroke-width="2.4" stroke-linecap="round"/><path d="M0 -6 Q20 -18 30 -6" fill="none" stroke="#dbe7ff" stroke-width="2.4" stroke-linecap="round"/><path d="M0 -2 Q24 -6 34 6" fill="none" stroke="#dbe7ff" stroke-width="2.4" stroke-linecap="round"/><path d="M0 2 Q24 6 32 18" fill="none" stroke="#dbe7ff" stroke-width="2.4" stroke-linecap="round"/><path d="M0 6 Q18 14 24 28" fill="none" stroke="#dbe7ff" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="0" cy="-8" rx="11" ry="14" fill="#e23636"/><path d="M-4 -16 L4 -16 L0 -8 L4 0 L-4 0 L0 -8Z" fill="#070b1a" opacity=".85"/><ellipse cx="0" cy="10" rx="8.5" ry="8" fill="#2f6bff"/><ellipse cx="-3.4" cy="12" rx="2.8" ry="3.6" fill="#fff" transform="rotate(-12 -3.4 12)"/><ellipse cx="3.4" cy="12" rx="2.8" ry="3.6" fill="#fff" transform="rotate(12 3.4 12)"/></g></g></g></g>
+    <path d="M12 68 V52 H28" fill="none" stroke="#ff4a4a" stroke-width="2.5" stroke-linecap="round" opacity=".8"/><path d="M428 68 V52 H412" fill="none" stroke="#ff4a4a" stroke-width="2.5" stroke-linecap="round" opacity=".8"/><path d="M12 232 V248 H28" fill="none" stroke="#ff4a4a" stroke-width="2.5" stroke-linecap="round" opacity=".8"/><path d="M428 232 V248 H412" fill="none" stroke="#ff4a4a" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+    <rect x="22" y="12" width="98" height="22" rx="3" fill="#ff4a4a"/>
+    <text class="num" x="71" y="28" text-anchor="middle">WEB-FILE 01</text>
+    <text class="tiny" x="130" y="28">// SPIDER-SENSE</text>
+    <circle class="dot" cx="358" cy="241" r="4" fill="#ff4a4a"/>
+    <text class="st" x="368" y="245">ACTIVE</text>
+    <text class="title" x="28" y="88" textLength="158" lengthAdjust="spacingAndGlyphs">SENTITRACKAI</text>
+    <polygon points="28,98 84,98 78,103 28,103" fill="url(#acc)"/>
+    <text x="28" y="118" class="desc" style="animation-delay:0.7s">AI-driven sentiment tracking and</text><text x="28" y="140" class="desc" style="animation-delay:0.85s">analysis of text and opinions.</text>
+    <g transform="translate(28,182)"><g class="chip" style="animation-delay:1.0s"><rect x="2.5" y="2.5" width="80" height="30" rx="15" fill="#ff4a4a" fill-opacity=".28"/><rect width="80" height="30" rx="15" fill="#070b1a" stroke="#ff4a4a" stroke-width="1.6"/><rect width="80" height="30" rx="15" fill="#ff4a4a" fill-opacity=".12"/><text x="40.0" y="20" text-anchor="middle" class="chiptxt">Python</text></g></g><g transform="translate(120,182)"><g class="chip" style="animation-delay:1.15s"><rect x="2.5" y="2.5" width="56" height="30" rx="15" fill="#ff4a4a" fill-opacity=".28"/><rect width="56" height="30" rx="15" fill="#070b1a" stroke="#ff4a4a" stroke-width="1.6"/><rect width="56" height="30" rx="15" fill="#ff4a4a" fill-opacity=".12"/><text x="28.0" y="20" text-anchor="middle" class="chiptxt">NLP</text></g></g><g transform="translate(188,182)"><g class="chip" style="animation-delay:1.3s"><rect x="2.5" y="2.5" width="136" height="30" rx="15" fill="#ff4a4a" fill-opacity=".28"/><rect width="136" height="30" rx="15" fill="#070b1a" stroke="#ff4a4a" stroke-width="1.6"/><rect width="136" height="30" rx="15" fill="#ff4a4a" fill-opacity=".12"/><text x="68.0" y="20" text-anchor="middle" class="chiptxt">Generative AI</text></g></g>
+    <text class="cta" x="28" y="246">SWING TO THE REPO  &#9656;</text>
+    <rect class="sheen" x="0" y="0" width="140" height="260" fill="url(#sheen)"/>
   </g>
-  <rect x="1.5" y="1.5" width="437" height="247" rx="21" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1.5"/>
-  <rect class="run" x="1.5" y="1.5" width="437" height="247" rx="21" fill="none" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" pathLength="1000"/>
+  <rect x="1.5" y="1.5" width="437" height="257" rx="21" fill="none" stroke="#ff4a4a" stroke-opacity=".35" stroke-width="1.5"/>
+  <rect class="run" x="1.5" y="1.5" width="437" height="257" rx="21" fill="none" stroke="url(#acc)" stroke-width="3.5" stroke-linecap="round" pathLength="1000"/>
 </svg>
