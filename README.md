@@ -1,113 +1,95 @@
-# 👋 Hi, I'm Hritik
+<div align="center">
 
-**Backend Developer | Python & Node.js | Gen AI Practitioner**
+<img src="assets/header.svg" alt="Hritik - Backend Developer" width="100%" />
 
-Building scalable backends and applying Generative AI — with hands-on focus on LLM token flows, prompt optimization, and cost/performance tuning.
+<a href="https://github.com/Hritik0052">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=00D9F5&center=true&vCenter=true&width=700&lines=Building+scalable+backends+%F0%9F%9A%80;Python+%26+Node.js+Developer+%F0%9F%90%8D;Django+%C2%B7+DRF+%C2%B7+FastAPI+%C2%B7+Express;Gen+AI%3A+tokens%2C+prompts%2C+cost+%26+latency+%E2%9A%A1" alt="Typing animation" />
+</a>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/DRF-A30000?style=flat&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat&logo=openai&logoColor=white)
-
----
-
-## 🚀 What I Do
-- Design and build backend services with **Python** and **Node.js / Express**
-- Develop web applications using **Django** and **Django REST Framework**
-- Work with **SQL** databases — schema design, queries, and optimization
-- Practice **Generative AI**: understanding of token flows, context windows, and prompt/response optimization
-
----
-
-## 💻 Skills
-
-**Languages**
-- Python, JavaScript, HTML, CSS
-
-**Backend & Frameworks**
-- Node.js, Express, Django, Django REST Framework, FastAPI
-
-**Frontend**
-- Bootstrap, Tailwind CSS, JavaScript
-
-**Databases**
-- SQL, PostgreSQL, SQLite
-
-**Generative AI**
-- LLM fundamentals, token flows & context management, prompt optimization, cost & latency tuning, API integration
-
-**Tools & Version Control**
-- Git, GitHub, VS Code
-
-**Other**
-- REST API design & integration, user authentication, role-based access, PDF generation
-
----
-
-## 📂 Projects
-
-### **SentiTrackAI**
-- AI-driven sentiment tracking and analysis
-- [View Repo](https://github.com/Hritik0052/SentiTrackAI)
-
-### **Billing Management System**
-- Django-based system for managing bills, items, and employees
-- PDF report generation, admin & employee dashboards
-- [View Repo](https://github.com/Hritik0052/BP)
-
-### **Ticket Raising System**
-- Django app for raising and tracking tickets
-- Auto-escalation feature for unresolved tickets
-- [View Repo](https://github.com/Hritik0052/Ticket-Raising-System)
-
-### **Other Projects**
-- Explore more projects in my [repositories](https://github.com/Hritik0052?tab=repositories)
-
----
-
-## 📈 GitHub
-
-<p align="left">
-  <img src="https://github.com/Hritik0052.png" width="110" height="110" alt="Hritik's GitHub avatar" style="border-radius:50%;" />
+<p>
+  <img src="https://img.shields.io/badge/Backend-Developer-00F5A0?style=for-the-badge&labelColor=0f172a" alt="Backend Developer" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Gen_AI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI" />
 </p>
 
-<p align="left">
+<p>
   <img src="https://komarev.com/ghpvc/?username=Hritik0052&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Hritik0052?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub Followers" />
 </p>
 
-**Featured Repositories**
+</div>
 
-<p align="left">
-  <a href="https://github.com/Hritik0052/devlearn-ai">
-    <img src="https://img.shields.io/github/stars/Hritik0052/devlearn-ai?style=for-the-badge&logo=github&label=DevLearn%20AI&color=092E20" alt="DevLearn AI stars" />
-  </a>
-  <a href="https://github.com/Hritik0052/SentiTrackAI">
-    <img src="https://img.shields.io/github/stars/Hritik0052/SentiTrackAI?style=for-the-badge&logo=github&label=SentiTrackAI&color=412991" alt="SentiTrackAI stars" />
-  </a>
-</p>
-<p align="left">
-  <a href="https://github.com/Hritik0052/BP">
-    <img src="https://img.shields.io/github/last-commit/Hritik0052/BP?style=for-the-badge&logo=git&label=Billing%20System" alt="Billing System last commit" />
-  </a>
-  <a href="https://github.com/Hritik0052/Ticket-Raising-System">
-    <img src="https://img.shields.io/github/last-commit/Hritik0052/Ticket-Raising-System?style=for-the-badge&logo=git&label=Ticket%20System" alt="Ticket System last commit" />
-  </a>
-</p>
+<img src="assets/divider.svg" alt="" width="100%" />
 
-<sub>👉 These badges pull live data straight from GitHub's API via shields.io — the same reliable service as the tech badges above, so they render everywhere.</sub>
+## 🚀 What I Do
 
----
+Building scalable backends and applying Generative AI — with hands-on focus on LLM token flows, prompt optimization, and cost/performance tuning.
+
+- ⚙️ Design and build backend services with **Python** and **Node.js / Express**
+- 🌐 Develop web applications using **Django** and **Django REST Framework**
+- 🗄️ Work with **SQL** databases — schema design, queries, and optimization
+- 🤖 Practice **Generative AI**: token flows, context windows, and prompt/response optimization
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## 💻 Skills
+
+<div align="center">
+  <img src="assets/skills.svg" alt="Skills: Python, JavaScript, Node.js, Express, Django, DRF, FastAPI, Bootstrap, Tailwind CSS, SQL, PostgreSQL, SQLite, Generative AI, Git, GitHub, VS Code, REST API design" width="100%" />
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## 📂 Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🧠 SentiTrackAI</h3>
+      <p>AI-driven sentiment tracking and analysis.</p>
+      <a href="https://github.com/Hritik0052/SentiTrackAI"><img src="https://img.shields.io/badge/View_Repo-412991?style=for-the-badge&logo=github" alt="View SentiTrackAI" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧾 Billing Management System</h3>
+      <p>Django system for managing bills, items and employees. PDF reports, admin &amp; employee dashboards.</p>
+      <a href="https://github.com/Hritik0052/BP"><img src="https://img.shields.io/badge/View_Repo-092E20?style=for-the-badge&logo=github" alt="View Billing System" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🎫 Ticket Raising System</h3>
+      <p>Django app for raising and tracking tickets, with auto-escalation of unresolved ones.</p>
+      <a href="https://github.com/Hritik0052/Ticket-Raising-System"><img src="https://img.shields.io/badge/View_Repo-A30000?style=for-the-badge&logo=github" alt="View Ticket System" /></a>
+    </td>
+  </tr>
+</table>
+
+Explore more in my [repositories](https://github.com/Hritik0052?tab=repositories).
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## 📈 GitHub
+
+<div align="center">
+
+<a href="https://github.com/Hritik0052/devlearn-ai"><img src="https://img.shields.io/github/stars/Hritik0052/devlearn-ai?style=for-the-badge&logo=github&label=DevLearn%20AI&color=092E20" alt="DevLearn AI stars" /></a>
+<a href="https://github.com/Hritik0052/SentiTrackAI"><img src="https://img.shields.io/github/stars/Hritik0052/SentiTrackAI?style=for-the-badge&logo=github&label=SentiTrackAI&color=412991" alt="SentiTrackAI stars" /></a>
+<a href="https://github.com/Hritik0052/BP"><img src="https://img.shields.io/github/last-commit/Hritik0052/BP?style=for-the-badge&logo=git&label=Billing%20System" alt="Billing System last commit" /></a>
+<a href="https://github.com/Hritik0052/Ticket-Raising-System"><img src="https://img.shields.io/github/last-commit/Hritik0052/Ticket-Raising-System?style=for-the-badge&logo=git&label=Ticket%20System" alt="Ticket System last commit" /></a>
+
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%" />
 
 ## 📬 Contact Me
-- 📧 Email: iamhritik2003@example.com
-- 💼 LinkedIn: [Hritik](https://www.linkedin.com/in/hritik-sharma-0a629525a/)
-- 🧩 LeetCode: [Profile](https://leetcode.com/u/6g1hDmkoCk/)
+
+<div align="center">
+
+<a href="mailto:iamhritik2003@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/hritik-sharma-0a629525a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/6g1hDmkoCk/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="" />
+
+</div>

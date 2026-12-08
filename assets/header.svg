@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Hritik - Backend Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/><stop offset="0.5" stop-color="#302b63"/><stop offset="1" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f5a0"><animate attributeName="stop-color" values="#00f5a0;#00d9f5;#a78bfa;#00f5a0" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#00d9f5"><animate attributeName="stop-color" values="#00d9f5;#a78bfa;#00f5a0;#00d9f5" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <clipPath id="clip"><rect width="900" height="240" rx="28"/></clipPath>
+  </defs>
+  <style>
+    .t1 { font: 800 64px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#txt); opacity: 0; animation: rise 1s .2s ease-out forwards; }
+    .t2 { font: 600 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e2e8f0; letter-spacing: 3px; opacity: 0; animation: rise 1s .6s ease-out forwards; }
+    .t3 { font: 400 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #94a3b8; opacity: 0; animation: rise 1s 1s ease-out forwards; }
+    .orb { animation: drift 9s ease-in-out infinite alternate; }
+    .orb2 { animation: drift 12s ease-in-out infinite alternate-reverse; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes drift { from { transform: translate(0,0); } to { transform: translate(40px,-20px); } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <circle class="orb" cx="130" cy="60" r="90" fill="#00f5a0" opacity="0.10"/>
+    <circle class="orb2" cx="780" cy="190" r="120" fill="#a78bfa" opacity="0.14"/>
+    <circle class="orb" cx="560" cy="30" r="60" fill="#00d9f5" opacity="0.10"/>
+    <path fill="#00d9f5" opacity="0.12">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0 190 Q225 150 450 190 T900 190 V240 H0Z;M0 190 Q225 230 450 190 T900 190 V240 H0Z;M0 190 Q225 150 450 190 T900 190 V240 H0Z"/>
+    </path>
+    <path fill="#a78bfa" opacity="0.16">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0 210 Q225 240 450 210 T900 210 V240 H0Z;M0 210 Q225 180 450 210 T900 210 V240 H0Z;M0 210 Q225 240 450 210 T900 210 V240 H0Z"/>
+    </path>
+    <text class="t2" x="450" y="62" text-anchor="middle">HELLO WORLD, I'M</text>
+    <text class="t1" x="450" y="132" text-anchor="middle">Hritik</text>
+    <text class="t3" x="450" y="170" text-anchor="middle">Backend Developer  •  Python &amp; Node.js  •  Gen AI Practitioner</text>
+  </g>
+  <rect x="1.5" y="1.5" width="897" height="237" rx="27" fill="none" stroke="url(#txt)" stroke-width="2" opacity="0.6"/>
+</svg>
